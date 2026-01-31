@@ -1,0 +1,65 @@
+body{
+    
+     font-family: Arial, sans-serif; 
+     background-color: #3737aa; 
+     padding: 60px; 
+     display: flex;
+     align-items: center;
+     justify-content: center;
+
+     
+    }
+
+h1{
+    padding: 30px;
+    text-align: center; 
+    color: #d35d0f; 
+    font-family:'Times New Roman', Times, serif;
+    font-size: 30px;
+    
+    
+}
+.container{
+    background-color: rgba(255, 255, 255, 0.938);
+    border-radius: 10px;
+    box-shadow: 0 1px 60px;
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+
+}
+
+img{
+    width: 120px;
+}
+
+.card{
+    width: 50px;
+}
+
+label{
+    
+font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+
+}
+
+input{
+    border-radius: 5px; 
+    border: 1px solid #524e4e; 
+    font-size: 16px; }
+
+.resultado{
+    width: 100px;
+}
+
+.calculo{
+    display: grid;
+    grid-template-columns: repeat(8, 55px)
+}
+
+
+
+
